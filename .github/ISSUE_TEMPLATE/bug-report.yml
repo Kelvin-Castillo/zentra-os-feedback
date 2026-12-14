@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Zentra OS does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include passwords, keys, serial numbers or personal details.
+        Security problem? Do not write it here; use the private form on the Security tab.
+  - type: input
+    id: build
+    attributes:
+      label: Zentra OS build
+      description: The version you downloaded, for example "0.3 Beta", or the first characters of the ISO's SHA-256.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Starting from the USB stick (live session)
+        - During installation
+        - First start after installation
+        - In daily use
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Computer
+      description: Make and model, or the virtual machine program. Say BIOS or UEFI if you know.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      description: Steps to see the problem, and the exact error text if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?

@@ -1,0 +1,23 @@
+name: Support question
+description: Ask how to do something in Zentra OS.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include passwords, keys, serial numbers or personal details.
+        Please look at https://zentradesktop.com/help/ first.
+  - type: input
+    id: build
+    attributes:
+      label: Zentra OS build
+      description: For example "0.3 Beta".
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what have you tried?
+    validations:
+      required: true

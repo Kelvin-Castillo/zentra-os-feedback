@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://zentradesktop.com/security/
+    about: Never report security problems in a public issue. Use the private form described here.
+  - name: Help pages
+    url: https://zentradesktop.com/help/
+    about: Common answers, including what to do if Zentra OS will not start.

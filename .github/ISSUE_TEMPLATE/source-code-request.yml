@@ -1,0 +1,29 @@
+name: Source code request
+description: Ask for the source code of a component of a Zentra OS release.
+labels: ["source-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The complete source for every release is downloadable next to the ISO; see https://zentradesktop.com/licenses/
+        Use this form if you cannot use those downloads or need the source in another form.
+        This issue is public. Do not post a postal address here; we will arrange delivery details with you privately.
+  - type: input
+    id: release
+    attributes:
+      label: Zentra OS release
+      description: The version, and if possible the ISO's SHA-256.
+    validations:
+      required: true
+  - type: textarea
+    id: components
+    attributes:
+      label: Which components?
+      description: Package names, or "everything".
+    validations:
+      required: true
+  - type: textarea
+    id: form
+    attributes:
+      label: How would you like to receive it?
+      description: For example a download link, or physical media (we may charge no more than our cost of making and shipping it).
